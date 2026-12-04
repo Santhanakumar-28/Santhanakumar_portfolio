@@ -1,0 +1,57 @@
+import React from 'react';
+import { SectionHeading } from '../common/SectionHeading';
+import { GlassCard } from '../common/GlassCard';
+import { RevealOnScroll } from '../animations/RevealOnScroll';
+import { Trophy, Star, Award, Zap } from 'lucide-react';
+
+const honors = [
+  {
+    title: '100 Days of LeetCode Challenge',
+    organization: 'Self-Driven Activity',
+    year: 'Ongoing',
+    desc: 'Consistently solving algorithmic challenges to improve problem-solving skills and master data structures.',
+  },
+  {
+    title: 'IoT & Raspberry Pi Projects',
+    organization: 'Personal Development',
+    year: '2023-Present',
+    desc: 'Built multiple hardware-software integrated projects using Raspberry Pi, sensors, and Python programming.',
+  }
+];
+
+export const Achievements: React.FC = () => {
+  return (
+    <section className="py-16 px-4 sm:px-6 lg:px-8 relative z-10 max-w-7xl mx-auto">
+      <SectionHeading
+        badge="11 // HONORS & RECOGNITIONS"
+        title="Engineering Awards & Accomplishments"
+        subtitle="Selected competition victories, hackathon titles, and industry recognitions."
+      />
+
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {honors.map((item, index) => (
+          <RevealOnScroll key={item.title} delay={index * 0.1}>
+            <GlassCard className="p-6 h-full flex flex-col justify-between group">
+              <div>
+                <div className="flex items-center justify-between mb-4">
+                  <div className="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400">
+                    <Trophy className="w-5 h-5" />
+                  </div>
+                  <span className="text-xs font-mono text-amber-300 font-semibold px-2.5 py-1 rounded-full bg-amber-500/10">
+                    {item.year}
+                  </span>
+                </div>
+
+                <h3 className="text-base font-bold text-white mb-1 group-hover:text-amber-300 transition-colors">
+                  {item.title}
+                </h3>
+                <h4 className="text-xs font-mono text-slate-400 mb-3">{item.organization}</h4>
+                <p className="text-xs text-slate-300 leading-relaxed font-light">{item.desc}</p>
+              </div>
+            </GlassCard>
+          </RevealOnScroll>
+        ))}
+      </div>
+    </section>
+  );
+};

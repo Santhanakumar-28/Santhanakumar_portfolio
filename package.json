@@ -1,0 +1,16 @@
+{
+  "name": "futuristic-portfolio-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix client",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "build:client": "npm run build --prefix client",
+    "preview": "npm run preview --prefix client",
+    "install:client": "npm install --prefix client --legacy-peer-deps"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
