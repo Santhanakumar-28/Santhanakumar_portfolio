@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌌 Aura — Award-Winning Futuristic 3D Full-Stack Portfolio
 
 A production-ready, enterprise-grade personal portfolio website with a futuristic space moonlit glassmorphic design, 3D WebGL animations, microservices REST API architecture, and an admin management command center.
@@ -133,3 +134,6 @@ npm run dev
 1. Create a free M0 cluster on MongoDB Atlas.
 2. Add Network Access IP `0.0.0.0/0` (Allow all for server deployments).
 3. Copy connection URI into your `server/.env`.
+=======
+# Santhanakumar_portfolio
+>>>>>>> 86cdaceca7bbaad8731457803fd19a225be52511
