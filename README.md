@@ -13,6 +13,8 @@ A production-ready, enterprise-grade personal portfolio website with a futuristi
 * **Butter-Smooth Interactions**: Lenis smooth scrolling, dual-ring interactive animated custom cursor, Framer Motion viewport reveal triggers, magnetic hover buttons, and typewriter text animation loops.
 * **Comprehensive 18 Sections**: Hero, About, Skills Matrix, Tech Stack Pillars, Services, Career Experience Timeline, Education, Certifications, Featured Projects, GitHub Stats Contribution Grid, Coding Profiles (LeetCode/HackerRank), Achievements, Executive Testimonials, Technical Blog, Resume Download, Contact Form, Footer, and 404 Error sector.
 
+
+
 ### ⚡ Technology Stack
 * **Frontend**: React 19, TypeScript 5.7, Vite 6, Tailwind CSS v4, Framer Motion, GSAP, React Three Fiber (`@react-three/fiber`), Drei (`@react-three/drei`), Lenis (`@lenis/react`), Lucide React Icons, React Helmet Async (SEO), React Hook Form, Zod.
 * **Backend**: Node.js, Express.js 4.21, MongoDB, Mongoose 8, JWT Authentication, bcryptjs, Nodemailer, Cloudinary CDN integration.
