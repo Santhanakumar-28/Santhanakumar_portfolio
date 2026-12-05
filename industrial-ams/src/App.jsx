@@ -21,7 +21,7 @@ import ToastContainer from './components/ui/ToastContainer';
 
 function AuthenticatedApp() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <AppLayout>
         <Routes>
           <Route path="/" element={<Navigate to="/dashboard" replace />} />
