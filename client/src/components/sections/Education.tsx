@@ -10,9 +10,9 @@ export const Education: React.FC = () => {
   return (
     <section className="py-24 px-4 sm:px-6 lg:px-8 relative z-10 max-w-5xl mx-auto">
       <SectionHeading
-        badge="06 // ACADEMIC BACKGROUND"
-        title="Rigorous foundations in computer science & distributed systems"
-        subtitle="Degrees, research specializations, and honors in computer engineering."
+        badge="06 // EDUCATION"
+        title="Academic Background"
+        subtitle="Undergraduate studies in Artificial Intelligence & Data Science and schooling credentials."
       />
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

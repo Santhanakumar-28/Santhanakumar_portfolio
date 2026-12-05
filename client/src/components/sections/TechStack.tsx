@@ -2,31 +2,31 @@ import React from 'react';
 import { SectionHeading } from '../common/SectionHeading';
 import { GlassCard } from '../common/GlassCard';
 import { RevealOnScroll } from '../animations/RevealOnScroll';
-import { Cpu, Server, Database, Cloud, Layout, Shield } from 'lucide-react';
+import { Cpu, Server, Database, Layout } from 'lucide-react';
 
 const stackPillars = [
   {
     icon: Layout,
     title: 'AI & Machine Learning',
-    desc: 'TensorFlow, Scikit-learn, OpenCV, YOLOv8, NumPy, Pandas, Predictive Modeling.',
+    desc: 'Machine Learning, Pandas, NumPy, Scikit-Learn, Regression & Classification Models.',
     color: 'from-indigo-500 to-cyan-400',
   },
   {
     icon: Server,
-    title: 'IoT & Embedded Systems',
-    desc: 'Raspberry Pi 4, GPIO Programming, Sensor Interfacing, Socket Programming.',
+    title: 'APIs, Backend & Databases',
+    desc: 'Flask, REST APIs, FastAPI, JWT Authentication, SQL, SQLite, PostgreSQL.',
     color: 'from-purple-500 to-indigo-500',
   },
   {
     icon: Database,
-    title: 'Web & Backend',
-    desc: 'Python, Flask, PHP, SQL, MySQL, HTML/CSS, JavaScript, Telegram Bot Integration.',
+    title: 'Programming & Web',
+    desc: 'Python, Java, SQL, HTML, CSS.',
     color: 'from-cyan-400 to-emerald-400',
   },
   {
-    icon: Cloud,
-    title: 'Tools & Hardware',
-    desc: 'Git, GitHub, VS Code, Power BI, Linux, DHT11, Ultrasonic & Sound Sensors.',
+    icon: Cpu,
+    title: 'Hardware & IoT',
+    desc: 'Raspberry Pi 4, DHT11, IR Sensor, Ultrasonic Sensor, Sound Sensor, LEDs.',
     color: 'from-purple-400 to-pink-500',
   },
 ];
@@ -35,9 +35,9 @@ export const TechStack: React.FC = () => {
   return (
     <section className="py-24 px-4 sm:px-6 lg:px-8 relative z-10 max-w-7xl mx-auto">
       <SectionHeading
-        badge="03 // ARCHITECTURAL PILLARS"
-        title="Battle-tested core technologies"
-        subtitle="Designed for maximum reliability, extreme speed, zero technical debt, and zero downtime."
+        badge="03 // CORE STACK"
+        title="Focused engineering capabilities"
+        subtitle="Practical technologies across AI/ML, backend APIs, relational databases, and Raspberry Pi hardware."
       />
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">

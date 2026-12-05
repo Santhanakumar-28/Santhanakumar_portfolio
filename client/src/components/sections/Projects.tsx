@@ -6,7 +6,7 @@ import { INITIAL_PROJECTS } from '../../lib/constants';
 import { ExternalLink, Github, Sparkles, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
-const categories = ['All', 'Full-Stack', 'Backend', 'AI / ML'];
+const categories = ['All', 'AI / ML', 'Full-Stack'];
 
 export const Projects: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState('All');
@@ -19,9 +19,9 @@ export const Projects: React.FC = () => {
   return (
     <section id="projects" className="py-24 px-4 sm:px-6 lg:px-8 relative z-10 max-w-7xl mx-auto">
       <SectionHeading
-        badge="08 // FEATURED WORK"
-        title="Engineering projects built for high scale"
-        subtitle="Explore selected applications featuring interactive WebGL interfaces, real-time analytics, and clean microservice architectures."
+        badge="08 // FEATURED PROJECTS"
+        title="AI & Full-Stack Projects"
+        subtitle="Hands-on applications built with Python, Flask, Scikit-learn, SQLite, PostgreSQL, HTML, and CSS."
       />
 
       {/* Category Pills */}

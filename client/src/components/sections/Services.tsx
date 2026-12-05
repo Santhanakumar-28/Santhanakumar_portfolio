@@ -2,41 +2,41 @@ import React from 'react';
 import { SectionHeading } from '../common/SectionHeading';
 import { GlassCard } from '../common/GlassCard';
 import { RevealOnScroll } from '../animations/RevealOnScroll';
-import { Code2, Cpu, Sparkles, Shield, Rocket, Layers } from 'lucide-react';
+import { Code2, Cpu, Sparkles, Layers } from 'lucide-react';
 
 const services = [
   {
     icon: Sparkles,
-    title: 'AI Model Development',
-    desc: 'Building and training custom machine learning models for computer vision and data analysis.',
+    title: 'AI & Machine Learning Models',
+    desc: 'Building and evaluating regression and classification models with Python, Scikit-Learn, Pandas, and NumPy.',
   },
   {
     icon: Code2,
-    title: 'Predictive Maintenance Solutions',
-    desc: 'Developing AI-powered systems that continuously monitor sensor data to detect potential component failures.',
+    title: 'REST APIs & Backend Services',
+    desc: 'Developing clean, authenticated backend services with Flask, FastAPI, JWT Authentication, SQLite, and PostgreSQL.',
   },
   {
     icon: Layers,
-    title: 'Full-Stack Web Applications',
-    desc: 'Creating end-to-end web applications with PHP, Python, Flask, HTML, CSS, and JavaScript.',
+    title: 'Data-Driven Web Applications',
+    desc: 'Building responsive full-stack interfaces with HTML, CSS, Python, and Flask backed by relational databases.',
   },
   {
     icon: Cpu,
-    title: 'Hardware & Sensor Integration',
-    desc: 'Interfacing Raspberry Pi with various sensors, GPIO programming, and socket programming for IoT projects.',
-  }
+    title: 'IoT & Raspberry Pi Integration',
+    desc: 'Interfacing Raspberry Pi 4 with DHT11, IR, Ultrasonic, Sound sensors, and LEDs for real-world automation.',
+  },
 ];
 
 export const Services: React.FC = () => {
   return (
     <section id="services" className="py-24 px-4 sm:px-6 lg:px-8 relative z-10 max-w-7xl mx-auto">
       <SectionHeading
-        badge="04 // SERVICES & OFFERINGS"
-        title="Solutions designed for visionary teams"
-        subtitle="Specialized architectural engineering services tailored for tech enterprises and ambitious startups."
+        badge="04 // WHAT I BUILD"
+        title="Practical AI, API & IoT solutions"
+        subtitle="Hands-on engineering across machine learning pipelines, backend web applications, and sensor-driven systems."
       />
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
         {services.map((service, index) => {
           const IconComp = service.icon;
           return (

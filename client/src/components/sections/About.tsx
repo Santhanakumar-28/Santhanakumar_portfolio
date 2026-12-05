@@ -4,19 +4,18 @@ import { GlassCard } from '../common/GlassCard';
 import { RevealOnScroll } from '../animations/RevealOnScroll';
 import { AnimatedCounter } from '../animations/AnimatedCounter';
 import { PERSONAL_INFO } from '../../lib/constants';
-import { Award, Code, Globe, Terminal, Cpu, ShieldCheck } from 'lucide-react';
+import { Code, Globe, Terminal, Cpu, ShieldCheck } from 'lucide-react';
 
 export const About: React.FC = () => {
   return (
     <section id="about" className="py-24 px-4 sm:px-6 lg:px-8 relative z-10 max-w-7xl mx-auto">
       <SectionHeading
-        badge="01 // ARCHITECT BIO"
-        title="Engineering digital perfection with creative mastery"
-        subtitle="A snapshot of my software engineering philosophy, experience background, and system metrics."
+        badge="01 // BIO"
+        title="Building intelligent AI & hardware-integrated solutions"
       />
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-        {/* Left Side: Avatar/Glass Card */}
+        {/* Left Side: Bio Glass Card */}
         <div className="lg:col-span-5 flex">
           <RevealOnScroll className="w-full flex">
             <GlassCard className="w-full relative flex flex-col justify-between overflow-hidden group border border-white/10">
@@ -46,13 +45,13 @@ export const About: React.FC = () => {
                   <div className="w-2.5 h-2.5 rounded-full bg-rose-500/80" />
                   <div className="w-2.5 h-2.5 rounded-full bg-amber-500/80" />
                   <div className="w-2.5 h-2.5 rounded-full bg-emerald-500/80" />
-                  <span className="ml-2 text-[10px] text-slate-500">architect.ts</span>
+                  <span className="ml-2 text-[10px] text-slate-500">profile.py</span>
                 </div>
-                <p><span className="text-purple-400">const</span> architect = &#123;</p>
-                <p className="pl-4"><span className="text-indigo-400">status</span>: <span className="text-emerald-400">'Active'</span>,</p>
-                <p className="pl-4"><span className="text-indigo-400">focus</span>: [<span className="text-cyan-300">'Microservices'</span>, <span className="text-cyan-300">'3D Graphics'</span>],</p>
-                <p className="pl-4"><span className="text-indigo-400">philosophy</span>: <span className="text-amber-300">'Zero-compromise code'</span></p>
-                <p>&#125;;</p>
+                <p><span className="text-purple-400">profile</span> = &#123;</p>
+                <p className="pl-4"><span className="text-indigo-400">"status"</span>: <span className="text-emerald-400">"Active"</span>,</p>
+                <p className="pl-4"><span className="text-indigo-400">"focus"</span>: [<span className="text-cyan-300">"AI / ML"</span>, <span className="text-cyan-300">"IoT &amp; Backend"</span>],</p>
+                <p className="pl-4"><span className="text-indigo-400">"cgpa"</span>: <span className="text-amber-300">8.5</span></p>
+                <p>&#125;</p>
               </div>
             </GlassCard>
           </RevealOnScroll>
@@ -67,10 +66,10 @@ export const About: React.FC = () => {
               </div>
               <div>
                 <span className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-                  <AnimatedCounter value={PERSONAL_INFO.yearsExperience} />
+                  <AnimatedCounter value={PERSONAL_INFO.codeCommits} />
                 </span>
-                <h4 className="text-sm font-semibold text-slate-200 mt-1">Years of Craftsmanship</h4>
-                <p className="text-xs text-slate-400 mt-1">Engineering robust software across multiple web eras.</p>
+                <h4 className="text-sm font-semibold text-slate-200 mt-1">LeetCode Problems Solved</h4>
+                <p className="text-xs text-slate-400 mt-1">Earned 100 Days Badge (2025) &amp; 50 Days Badge (2025, 2026).</p>
               </div>
             </GlassCard>
           </RevealOnScroll>
@@ -82,10 +81,10 @@ export const About: React.FC = () => {
               </div>
               <div>
                 <span className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-                  <AnimatedCounter value={PERSONAL_INFO.completedProjects} />
+                  <AnimatedCounter value="150+" />
                 </span>
-                <h4 className="text-sm font-semibold text-slate-200 mt-1">Shipped Projects</h4>
-                <p className="text-xs text-slate-400 mt-1">Production applications spanning fintech, AI, & SaaS.</p>
+                <h4 className="text-sm font-semibold text-slate-200 mt-1">CodeChef Problems Solved</h4>
+                <p className="text-xs text-slate-400 mt-1">Strong problem-solving foundation in data structures &amp; algorithms.</p>
               </div>
             </GlassCard>
           </RevealOnScroll>
@@ -97,10 +96,10 @@ export const About: React.FC = () => {
               </div>
               <div>
                 <span className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-                  <AnimatedCounter value={PERSONAL_INFO.codeCommits} />
+                  <AnimatedCounter value={PERSONAL_INFO.completedProjects} />
                 </span>
-                <h4 className="text-sm font-semibold text-slate-200 mt-1">Production Commits</h4>
-                <p className="text-xs text-slate-400 mt-1">Clean, battle-tested, type-safe open-source & enterprise code.</p>
+                <h4 className="text-sm font-semibold text-slate-200 mt-1">Featured AI &amp; Web Projects</h4>
+                <p className="text-xs text-slate-400 mt-1">StudyMateAI &amp; ChurnAI built with Python, Flask, and Scikit-learn.</p>
               </div>
             </GlassCard>
           </RevealOnScroll>
@@ -114,8 +113,8 @@ export const About: React.FC = () => {
                 <span className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
                   <AnimatedCounter value={PERSONAL_INFO.satisfiedClients} />
                 </span>
-                <h4 className="text-sm font-semibold text-slate-200 mt-1">Global Clients</h4>
-                <p className="text-xs text-slate-400 mt-1">High-impact partners from startups to enterprise brands.</p>
+                <h4 className="text-sm font-semibold text-slate-200 mt-1">Verified Certifications</h4>
+                <p className="text-xs text-slate-400 mt-1">AWS Cloud &amp; AI Practitioner, NPTEL, Cisco, HP LIFE, and more.</p>
               </div>
             </GlassCard>
           </RevealOnScroll>

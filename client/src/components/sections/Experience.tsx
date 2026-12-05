@@ -10,9 +10,9 @@ export const Experience: React.FC = () => {
   return (
     <section id="experience" className="py-24 px-4 sm:px-6 lg:px-8 relative z-10 max-w-5xl mx-auto">
       <SectionHeading
-        badge="05 // CAREER TIMELINE"
-        title="Proven track record of architectural leadership"
-        subtitle="Chronological timeline of principal software engineering roles and key enterprise achievements."
+        badge="05 // WORK EXPERIENCE"
+        title="Internship & Hands-On Experience"
+        subtitle="Practical industry experience building responsive web applications."
       />
 
       <div className="relative border-l border-indigo-500/30 ml-4 sm:ml-8 space-y-12">

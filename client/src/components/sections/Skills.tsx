@@ -4,7 +4,7 @@ import { GlassCard } from '../common/GlassCard';
 import { RevealOnScroll } from '../animations/RevealOnScroll';
 import { INITIAL_SKILLS } from '../../lib/constants';
 
-const categories = ['All', 'Frontend', 'Backend', 'Database', 'DevOps & Cloud', 'Tools & Methods'];
+const categories = ['All', 'Programming', 'Web Dev', 'AI & ML', 'APIs & Backend', 'Databases', 'Hardware & IoT'];
 
 export const Skills: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState('All');
@@ -17,9 +17,9 @@ export const Skills: React.FC = () => {
   return (
     <section id="skills" className="py-24 px-4 sm:px-6 lg:px-8 relative z-10 max-w-7xl mx-auto">
       <SectionHeading
-        badge="02 // TECHNICAL PROFICIENCY"
-        title="Command over the modern software stack"
-        subtitle="End-to-end expertise across frontend frameworks, backend engines, databases, cloud, and microservice infrastructure."
+        badge="02 // TECHNICAL SKILLS"
+        title="Core technical stack & skills"
+        subtitle="Programming, AI/ML modeling, backend APIs, databases, and Raspberry Pi hardware integration."
       />
 
       {/* Category Pills */}

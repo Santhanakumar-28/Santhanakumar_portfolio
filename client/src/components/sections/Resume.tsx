@@ -10,8 +10,8 @@ export const Resume: React.FC = () => {
     <section className="py-24 px-4 sm:px-6 lg:px-8 relative z-10 max-w-5xl mx-auto">
       <SectionHeading
         badge="14 // CURRICULUM VITAE"
-        title="Comprehensive Resume & Career Credentials"
-        subtitle="Download my complete technical CV detailing full leadership history, publications, and system architecture qualifications."
+        title="Resume & Career Credentials"
+        subtitle="Download or preview my latest 2-page PDF resume covering education, skills, internship, achievements, projects, and certifications."
       />
 
       <RevealOnScroll>
@@ -22,7 +22,7 @@ export const Resume: React.FC = () => {
 
           <h3 className="text-2xl font-bold text-white mb-2">{PERSONAL_INFO.fullName} — AI & Data Science</h3>
           <p className="text-xs font-mono text-indigo-400 mb-8 max-w-md mx-auto">
-            Official PDF Document • Updated Dec 2026 • 1 Page
+            Official PDF Document • Updated Dec 2026 • 2 Pages
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-xl mx-auto mb-10 text-xs font-mono text-slate-300">

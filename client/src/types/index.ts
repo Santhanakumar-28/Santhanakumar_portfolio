@@ -19,7 +19,20 @@ export interface Skill {
   _id: string;
   name: string;
   icon: string;
-  category: 'Frontend' | 'Backend' | 'Database' | 'DevOps & Cloud' | 'Tools & Methods' | 'Programming' | 'AI & ML' | 'IoT & Hardware' | 'Web & Tools';
+  category:
+    | 'Frontend'
+    | 'Backend'
+    | 'Database'
+    | 'DevOps & Cloud'
+    | 'Tools & Methods'
+    | 'Programming'
+    | 'Web Dev'
+    | 'AI & ML'
+    | 'APIs & Backend'
+    | 'Databases'
+    | 'Hardware & IoT'
+    | 'IoT & Hardware'
+    | 'Web & Tools';
   proficiency: number; // 0 - 100
   order: number;
 }
