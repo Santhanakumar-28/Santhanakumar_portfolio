@@ -17,6 +17,11 @@ import { BlogPage } from './pages/BlogPage';
 import { BlogPostPage } from './pages/BlogPostPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 
+const routerBase =
+  import.meta.env.BASE_URL === '/'
+    ? '/'
+    : import.meta.env.BASE_URL.replace(/\/+$/, '');
+
 export const App: React.FC = () => {
   useEffect(() => {
     console.log('[App] Mounted — React 19 runtime active ✓');
@@ -42,7 +47,7 @@ export const App: React.FC = () => {
 
   return (
     <HelmetProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={routerBase}>
         {/* Loading Screen */}
         <Loader />
 

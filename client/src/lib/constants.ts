@@ -1,5 +1,9 @@
 import { Project, Skill, Experience, Education, Certification, Achievement, Testimonial, BlogPost, CodingProfile } from '../types';
 
+const BASE_URL = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+
 export const PERSONAL_INFO = {
   name: 'Santhanakumar',
   fullName: 'Santhanakumar S',
@@ -18,8 +22,8 @@ export const PERSONAL_INFO = {
   linkedin: 'https://www.linkedin.com/in/santhanakumar-s-140776328',
   twitter: 'https://twitter.com',
   discord: 'https://discord.com',
-  photoUrl: '/profile.jpg',
-  resumeUrl: '/resume.pdf',
+  photoUrl: `${BASE_URL}profile.jpg`,
+  resumeUrl: `${BASE_URL}resume.pdf`,
   yearsExperience: '1+',
   completedProjects: '10+',
   satisfiedClients: '0+',

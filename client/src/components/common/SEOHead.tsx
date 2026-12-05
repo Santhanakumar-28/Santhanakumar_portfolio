@@ -8,11 +8,15 @@ interface SEOHeadProps {
   url?: string;
 }
 
+const BASE_URL = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+
 export const SEOHead: React.FC<SEOHeadProps> = ({
   title = 'Aura — Senior Full-Stack Architect & Creative Developer',
   description = 'Award-winning portfolio featuring futuristic 3D WebGL experiences, microservices architecture, and glassmorphism UI.',
-  image = '/og-image.png',
-  url = 'https://aurasystema.dev',
+  image = `${BASE_URL}profile.jpg`,
+  url = 'https://santhanakumar-28.github.io/Santhanakumar_portfolio/',
 }) => {
   return (
     <Helmet>
